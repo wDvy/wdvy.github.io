@@ -34,7 +34,7 @@ export const divider2 = withBasePath(
   '/assets/Images/dividers/Dividers_Golden_SVG/Dividers_golden_04.svg'
 );
 export const magicDude = withBasePath('/assets/Images/magicFella.jpg');
-export const HeroVideo = withBasePath('/assets/video/HeroVid.mp4');
+export const HeroVideo = withBasePath('/assets/video/newhero.webm');
 export const LorehollowTransparent = withBasePath(
   '/assets/Images/Lorehollow/LorehollowCrests-Main.png'
 );
