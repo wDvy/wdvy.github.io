@@ -149,7 +149,6 @@ export default function Home() {
             Advancing Story - based on the decisions of the questees and interactions with guests,
             the story will advance each week. YOU decide the fate of the marketplace.
           </p>
-          <p>Calendar</p>
         </div>
       </section>
 

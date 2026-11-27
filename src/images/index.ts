@@ -9,9 +9,13 @@ export function withBasePath(path: string) {
   return `${basePath}${path}`;
 }
 
+// -- New images
+
+export const PotionShop = withBasePath('/assets/Images/2026-Stills/PotionShop.webp');
+
 export const Logo = withBasePath('/assets/Images/NewLogoPurple+Shadow1.png');
 export const Banner = withBasePath('/assets/Images/Eventbrite Banner.webp');
-export const SantaMagic = withBasePath('/assets/Images/santa&magic.jpg');
+export const RoomDeco = withBasePath('/assets/Images/2026-Stills/RoomDeco.webp');
 export const Lorehollow2025 = withBasePath('/assets/Images/midwinter2025.jpg');
 export const Puzzle2025 = withBasePath('/assets/Images/2025puzzle.jpg');
 export const Wlky = withBasePath('/assets/Images/wlky.jpg');
@@ -46,8 +50,13 @@ export const Otho = withBasePath('/assets/Images/Markies/Otho.png');
 
 export const Vesper = withBasePath('/assets/Images/Lorehollow/VesperNightingale.png');
 export const Evanora = withBasePath('/assets/Images/Lorehollow/EvanoraLace.png');
-
-export const VictorCreo = withBasePath('/assets/Images/Lorehollow/VictorCreo.png');
+export const AlyxPreston = withBasePath('/assets/Images/Markies/alyx.webp');
+export const DrCoil = withBasePath('/assets/Images/Markies/drcoil.webp');
+export const HawthornPike = withBasePath('/assets/Images/Markies/HawthornPike.webp');
+export const kitMarlowe = withBasePath('/assets/Images/Markies/thekitmarlow.webp');
+export const TerenLance = withBasePath('/assets/Images/Markies/terens.webp');
+export const KeeperGrimmoire = withBasePath('/assets/Images/Markies/keeper.webp');
+export const VictorCreo = withBasePath('/assets/Images/Lorehollow/VictorCreo.webp');
 
 //Lorehollow
 export const AshThornCrest = withBasePath('/assets/Images/Lorehollow/Ashthorn.webp');

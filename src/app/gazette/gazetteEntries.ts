@@ -1,12 +1,12 @@
 import { type GazetteFeedEntry } from '../../components/GazetteFeed';
-import { SantaMagic } from '../../images';
+import { RoomDeco } from '../../images';
 
 export const gazetteEntries: GazetteFeedEntry[] = [
   {
     headline: 'Magical Midwinter Returns to Louisville!',
     date: 'Special Imaginarium Edition | July 17–20, 2026',
     dek: 'After a successful first year partnering with Lorehollow Academy to bring the Magical Midwinter Marketplace to a new city, the Market Master has decided to visit Louisville, KY once again in 2026.',
-    imageSrc: SantaMagic,
+    imageSrc: RoomDeco,
     imageAlt: 'Market Gazette illustrated page template',
     imageCaption:
       'The Markies receive a visit from the Jolly Old Elf himself! Santa loves Magical Midwinter!',

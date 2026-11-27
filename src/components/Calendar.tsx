@@ -37,7 +37,7 @@ const calendar: CalendarWeek[] = [
           },
           { text: '7-9:30p | 1133 Tarot & Charm Readings', href: 'https://1133energy.com/' },
           {
-            text: '7-9p | Alicia New, Kentucy Songbird',
+            text: '7-9p | Alicia New, Kentucky Songbird',
             href: 'https://www.facebook.com/p/Alicia-New-Music-100071712134275/',
           },
           {
@@ -116,7 +116,7 @@ const calendar: CalendarWeek[] = [
             href: 'https://threemoonisis.wixsite.com/threemoonisis',
           },
           {
-            text: '6-9p | Alicia New, Kentucy Songbird',
+            text: '6-9p | Alicia New, Kentucky Songbird',
             href: 'https://www.facebook.com/p/Alicia-New-Music-100071712134275/',
           },
           { text: '3-9:30p | 1133 Tarot & Charm Readings', href: 'https://1133energy.com/' },
@@ -163,7 +163,7 @@ const calendar: CalendarWeek[] = [
             href: 'https://threemoonisis.wixsite.com/threemoonisis',
           },
           {
-            text: '6-9p | Alicia New, Kentucy Songbird',
+            text: '6-9p | Alicia New, Kentucky Songbird',
             href: 'https://www.facebook.com/p/Alicia-New-Music-100071712134275/',
           },
           {
@@ -213,7 +213,7 @@ const calendar: CalendarWeek[] = [
           { text: '3-6p | Jacob Lyons (pirate illusionist)' },
           { text: '3-9:30p | 1133 Tarot & Charm Readings', href: 'https://1133energy.com/' },
           {
-            text: '6-9p | Alicia New, Kentucy Songbird',
+            text: '6-9p | Alicia New, Kentucky Songbird',
             href: 'https://www.facebook.com/p/Alicia-New-Music-100071712134275/',
           },
           {
@@ -233,7 +233,10 @@ const calendar: CalendarWeek[] = [
           },
           { text: '3-7p | Jacob Lyons (pirate illusionist)' },
           { text: '3-9p | Crows Nest Tarot & Divination' },
-          { text: '7-9p | Grae Kent, singer-songwriter' },
+          {
+            text: '7-9p | Grae Kent, singer-songwriter',
+            href: 'https://www.instagram.com/graekent?fqnt=Z3pzaDR4dGVvOTRw',
+          },
         ],
       },
     ],

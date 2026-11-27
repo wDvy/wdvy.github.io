@@ -4,7 +4,7 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { submitNewsletterEmail } from '../lib/newsletter';
 
 const STORAGE_KEY = 'mm-newsletter-dismissed-at';
-const SHOW_AFTER_MS = 5000;
+const SHOW_AFTER_MS = 30000;
 const SUPPRESS_FOR_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
 
 type Status = 'idle' | 'submitting' | 'success' | 'error';

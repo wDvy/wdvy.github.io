@@ -1,6 +1,6 @@
 'use client';
 import Image from 'next/image';
-import { Logo, Banner, SantaMagic, divider, magicDude, HeroVideo } from '../images';
+import { Logo, Banner, RoomDeco, divider, PotionShop, HeroVideo } from '../images';
 import Navbar from '../components/Navbar';
 import { useState, useEffect } from 'react';
 import IntroOverlay from '../components/IntroOverlay';
@@ -97,11 +97,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="md:order-2 w-full flex items-center justify-center">
               <Image
-                src={SantaMagic}
+                src={RoomDeco}
                 alt="santa and midwinter staff"
-                width={400}
-                height={400}
-                className="w-full h-auto max-w-sm object-contain rounded-xl shadow-lg"
+                width={500}
+                height={500}
+                className="w-full h-auto max-w-m object-contain rounded-xl shadow-lg"
                 priority
               />
             </div>
@@ -142,11 +142,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="w-full flex items-center justify-center">
               <Image
-                src={magicDude}
+                src={PotionShop}
                 alt="Magical Midwinter Market Logo"
-                width={400}
-                height={400}
-                className="w-full h-auto max-w-sm object-contain rounded-xl shadow-lg"
+                width={600}
+                height={600}
+                className="w-full h-auto max-w-m  rounded-xl shadow-lg"
                 priority
               />
             </div>

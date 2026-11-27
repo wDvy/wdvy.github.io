@@ -27,7 +27,7 @@ export default function ContactPage() {
             <h2 className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">Email</h2>
             <p className="mt-2">
               <a
-                href="mailto:info@magicalmidwinter.com"
+                href="mailto:admin@magicalmidwinter.com"
                 className="text-[var(--color-alchemy)] hover:text-[var(--color-bloom)] underline"
               >
                 admin@magicalmidwinter.com
